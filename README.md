@@ -1,4 +1,4 @@
-# Dharani K S — Animated Developer Portfolio
+# Dharani K S —  Developer Portfolio
 
 ## Files
 - `index.html` — page structure and portfolio content
